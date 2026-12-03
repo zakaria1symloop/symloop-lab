@@ -78,6 +78,10 @@ export default function Footer() {
             <span className="block w-1.5 h-1.5 bg-white rounded-full animate-pulse" />
             <span className="font-mono text-[10px] tracking-[0.2em] uppercase text-white/40">All systems · production</span>
           </div>
+          {/* TechBehemoths company verification: must stay a follow link (no nofollow). */}
+          <a href="https://techbehemoths.com/company/symloop-ai" target="_blank" rel="noopener" data-techbehemoths-verification="">
+            <img src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg" alt="TechBehemoths Verification" />
+          </a>
           <div className="font-mono text-[10px] tracking-[0.2em] uppercase text-white/30">
             © {year} Symloop AI · Algiers · Engineered for MENA regulated industries
           </div>
